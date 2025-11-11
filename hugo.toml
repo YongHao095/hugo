@@ -1,0 +1,17 @@
+baseURL = 'https://你的用户名.github.io/'
+languageCode = 'zh-cn'
+title = '我的网站'
+theme = 'ananke'
+
+[pagination]
+  pagerSize = 10
+
+[author]
+  name = "你的名字"
+
+[social]
+  github = "你的GitHub用户名"
+
+[params]
+  description = "我的个人网站"
+  show_reading_time = true
